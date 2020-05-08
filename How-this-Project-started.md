@@ -1,8 +1,8 @@
-## Origin
+## Origin:
 This Project began with my learning of Javascript. 
 
 
-## Naming
+## Naming:
 1. Egg Function
 2. DEATH_BOT 
 3. DEATH_BOTTy

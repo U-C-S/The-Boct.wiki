@@ -1,0 +1,1 @@
+Copyright 2020 [The-UCS-Variable](https://github.com/The-UCS-Variable/)
